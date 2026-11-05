@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- TROQUE: seu nome e descrição -->
+  <title>Carlos Henrique — Portfólio</title>
+  <meta name="description" content="Carlos Henrique Pereira da Silva: Analista de Redes, Desenvolvedor Full Stack e sócio da RD Nexus, empresa de sistemas para provedores de internet.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ ABERTURA ============ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__logo">CH</div>
+    <div class="loader__line"></div>
+  </div>
+
+  <!-- ============ MENU ============ -->
+  <header class="nav" id="nav">
+    <a href="#inicio" class="nav__logo">CH</a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#rdnexus">RD Nexus</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#trajetoria">Trajetória</a>
+      <a href="#certificacoes">Certificações</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a href="#contato" class="nav__cta">Fale comigo <span>↗</span></a>
+    <button class="nav__toggle" id="navToggle" aria-label="Abrir menu"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="hero__content">
+        <p class="eyebrow reveal"><span class="dot"></span> Redes · Desenvolvimento · RD Nexus · Parnamirim, RN</p>
+        <!-- TROQUE: seu nome (uma palavra por linha) -->
+        <h1 class="hero__title reveal">
+          <span class="metal">CARLOS</span>
+          <span class="metal">HENRIQUE</span>
+        </h1>
+        <!-- TROQUE: sua apresentação -->
+        <p class="hero__text reveal">
+          Analista de Redes, Desenvolvedor Full Stack e sócio da RD Nexus.
+          Aqui mostro os sistemas para provedores que construímos em equipe
+          na RD Nexus e os projetos que eu mesmo desenvolvi.
+        </p>
+        <div class="hero__actions reveal">
+          <a href="#rdnexus" class="btn btn--light">Conhecer a RD Nexus <span>→</span></a>
+          <a href="#projetos" class="btn btn--ghost">Ver projetos <span>↓</span></a>
+        </div>
+      </div>
+
+      <div class="hero__photo reveal">
+        <!-- TROQUE: salve sua foto em assets/foto.png (fundo escuro ou transparente fica melhor) -->
+        <img src="assets/foto.jpg" alt="Foto de Carlos Henrique" onerror="this.parentElement.classList.add('is-empty')">
+        <div class="photo-placeholder">
+          <svg viewBox="0 0 200 240" aria-hidden="true"><circle cx="100" cy="80" r="44"/><path d="M20 240c0-55 36-90 80-90s80 35 80 90z"/></svg>
+          <span>assets/foto.jpg</span>
+        </div>
+      </div>
+
+      <a href="#rdnexus" class="hero__scroll">Role para ver <span>↓</span></a>
+
+      <!-- TROQUE: seus números -->
+      <div class="stats reveal">
+        <div class="stat"><strong data-count="2">0</strong><span>+</span><small>anos em redes e telecom</small></div>
+        <div class="stat"><strong data-count="6">0</strong><small>projetos desenvolvidos</small></div>
+        <div class="stat"><strong data-count="360">0</strong><span>h</span><small>de formação certificada</small></div>
+        <div class="stat"><strong data-count="7">0</strong><span>º</span><small>período de Eng. da Computação</small></div>
+      </div>
+    </section>
+
+    <!-- ============ RD NEXUS ============ -->
+    <section class="rdn" id="rdnexus">
+      <div class="container">
+        <div class="rdn__head">
+          <div>
+            <p class="kicker reveal">RD Nexus · Desenvolvido em equipe</p>
+            <h2 class="display reveal">TECNOLOGIA<br>FEITA PARA<br>PROVEDOR.</h2>
+          </div>
+          <p class="muted reveal rdn__intro">
+            Sou sócio e gerente da RD Nexus. Os sistemas abaixo foram
+            desenvolvidos pela equipe da empresa, e eu faço parte desse grupo,
+            levando a experiência do dia a dia de um provedor. Juntos, eles
+            cobrem atendimento, cobrança, equipe de campo, gestão e Anatel.
+          </p>
+        </div>
+
+        <div class="rdn__grid">
+          <article class="rdn-card rdn-card--wide reveal">
+            <div class="rdn-card__text">
+              <p class="rdn-card__tag">ERP / SGP do provedor</p>
+              <h3>Provix</h3>
+              <p>Clientes, contratos, faturas, rede, estoque, nota fiscal de telecom e o arquivo mensal da Anatel no mesmo sistema.</p>
+              <ul class="tags"><li>Clientes por NAS</li><li>Boletos e Pix</li><li>NFCom</li><li>Anatel / DICI</li><li>OLT e TR-069</li></ul>
+            </div>
+            <div class="rdn-card__shot"><img src="assets/rdnexus/provix.jpg" alt="Painel do Provix com dados de demonstração" loading="lazy"></div>
+          </article>
+
+          <article class="rdn-card rdn-card--chat reveal">
+            <div class="rdn-card__text">
+              <p class="rdn-card__tag">Atendimento e cobrança</p>
+              <h3>Chat com IA</h3>
+              <p>Agentes de IA no WhatsApp oficial que atendem suporte, financeiro e comercial 24h, mandam Pix e boleto na conversa e passam para um humano quando precisa.</p>
+            </div>
+            <div class="rdn-card__shot rdn-card__shot--chat"><img src="assets/rdnexus/chat.png" alt="Ilustração de atendimento pelo Chat com IA" loading="lazy"></div>
+          </article>
+
+          <article class="rdn-card reveal">
+            <div class="rdn-card__text">
+              <p class="rdn-card__tag">Gestão de campo</p>
+              <h3>OS Desk</h3>
+              <p>Ordens de serviço sincronizadas com o SGP, ranking dos técnicos, avaliação do cliente, frota com GPS e estoque de material de fibra.</p>
+            </div>
+            <div class="rdn-card__shot"><img src="assets/rdnexus/osdesk.jpg" alt="Painel de ordens de serviço do OS Desk com dados de demonstração" loading="lazy"></div>
+          </article>
+
+          <article class="rdn-card rdn-card--gestao reveal">
+            <div class="rdn-card__text">
+              <p class="rdn-card__tag">Financeiro, RH e ponto</p>
+              <h3>Gestão Empresarial</h3>
+              <p>Caixa, contas a pagar e receber, DRE, lojas, funcionários, ponto e folha, com acesso separado por área, MFA e logs de auditoria.</p>
+            </div>
+            <div class="rdn-card__shot"><img src="assets/rdnexus/gestao.jpg" alt="Painel da Gestão Empresarial com dados de demonstração" loading="lazy"></div>
+          </article>
+
+          <article class="rdn-card rdn-card--site reveal">
+            <div class="rdn-card__text">
+              <p class="rdn-card__tag">Presença digital</p>
+              <h3>Site Institucional</h3>
+              <p>O site do provedor pensado para vender, ligado direto ao atendimento com IA.</p>
+            </div>
+            <ol class="rdn-steps">
+              <li><span>01</span>Planos em destaque</li>
+              <li><span>02</span>Pré-cadastro online</li>
+              <li><span>03</span>Botão direto para o WhatsApp</li>
+              <li><span>04</span>Rápido no celular</li>
+            </ol>
+          </article>
+        </div>
+
+        <div class="rdn__cta reveal">
+          <p class="rdn__brand">RD NE<span>X</span>US</p>
+          <p class="muted">Tem um provedor? Agende uma demonstração.</p>
+          <div class="rdn__cta-links">
+            <a href="https://wa.me/5584920006209" class="btn btn--light" target="_blank" rel="noopener">WhatsApp (84) 92000-6209 <span>↗</span></a>
+            <a href="mailto:comercial@rd-nexus.com" class="btn btn--ghost">comercial@rd-nexus.com <span>↗</span></a>
+          </div>
+        </div>
+        <p class="rdn__note">Sistemas desenvolvidos pela equipe RD Nexus. Telas reais, com dados de demonstração.</p>
+      </div>
+    </section>
+
+    <!-- ============ PROJETOS (troca ao rolar) ============ -->
+    <section class="projects" id="projetos">
+      <div class="projects__sticky">
+        <div class="projects__info">
+          <p class="kicker">Projetos pessoais</p>
+          <h2 class="display">O QUE EU<br>JÁ CONSTRUÍ.</h2>
+          <p class="muted projects__lead">Desenvolvidos por mim, com o código no meu GitHub. Role a página para passar por eles.</p>
+
+          <!-- TROQUE: um bloco .project por projeto -->
+          <div class="projects__list">
+            <article class="project is-active">
+              <p class="project__num">01 <small>/ 06</small></p>
+              <h3>TheBoss · Gestão de Barbearia</h3>
+              <p>Sistema de agenda, clientes, atendimento, pagamentos e relatórios, planejado para virar um SaaS com várias barbearias. Tem testes de ponta a ponta, backups criptografados e deploy com Docker.</p>
+              <ul class="tags"><li>TypeScript</li><li>Fastify</li><li>React</li><li>PostgreSQL</li><li>Docker</li></ul>
+              <div class="project__links"><span class="link link--static">Código privado · demonstração sob pedido</span></div>
+            </article>
+            <article class="project">
+              <p class="project__num">02 <small>/ 06</small></p>
+              <h3>Nossa Finança</h3>
+              <p>Gestão financeira pessoal e do casal, com receitas, despesas, contas, metas e planejamento.</p>
+              <ul class="tags"><li>Next.js</li><li>Prisma</li><li>NextAuth</li><li>Zod</li></ul>
+              <div class="project__links"><a href="https://nossa-financa.vercel.app" class="link" target="_blank" rel="noopener">Ver site ↗</a></div>
+            </article>
+            <article class="project">
+              <p class="project__num">03 <small>/ 06</small></p>
+              <h3>Perícia Histórica</h3>
+              <p>Jogo de investigação no navegador baseado em casos reais resolvidos pela perícia. Cada caso ensina uma técnica forense e mostra as fontes no final.</p>
+              <ul class="tags"><li>TypeScript</li><li>Vite</li><li>Vitest</li><li>CI</li></ul>
+              <div class="project__links">
+                <a href="https://carlosdevnet131036.github.io/pericia-historica/" class="link" target="_blank" rel="noopener">Jogar ↗</a>
+                <a href="https://github.com/Carlosdevnet131036/pericia-historica" class="link" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </article>
+            <article class="project">
+              <p class="project__num">04 <small>/ 06</small></p>
+              <h3>Aprenda Sistemas Fluidomecânicos</h3>
+              <p>Plataforma de estudo com trilha de aulas, revisão espaçada, simulados e 15 calculadoras. Coberta por 222 testes automatizados.</p>
+              <ul class="tags"><li>React</li><li>TypeScript</li><li>KaTeX</li><li>Testing Library</li></ul>
+              <div class="project__links">
+                <a href="https://carlosdevnet131036.github.io/aprenda-sistemas-fluidomecanicos/" class="link" target="_blank" rel="noopener">Ver site ↗</a>
+                <a href="https://github.com/Carlosdevnet131036/aprenda-sistemas-fluidomecanicos" class="link" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </article>
+            <article class="project">
+              <p class="project__num">05 <small>/ 06</small></p>
+              <h3>Simulador de Water Cooler</h3>
+              <p>Simulador interativo de refrigeração líquida que desenvolvi para um trabalho da faculdade, com número de Reynolds, curva da bomba e simulação de falhas.</p>
+              <ul class="tags"><li>TypeScript</li><li>Vite</li><li>GitHub Actions</li></ul>
+              <div class="project__links">
+                <a href="https://carlosdevnet131036.github.io/a3-water-cooler/" class="link" target="_blank" rel="noopener">Ver site ↗</a>
+                <a href="https://github.com/Carlosdevnet131036/a3-water-cooler" class="link" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </article>
+            <article class="project">
+              <p class="project__num">06 <small>/ 06</small></p>
+              <h3>Plataforma Web de Casamento</h3>
+              <p>Site de casamento com gestão de convidados, lista de presentes, pagamentos e painel administrativo.</p>
+              <ul class="tags"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Prisma</li><li>PostgreSQL</li></ul>
+              <div class="project__links"><span class="link link--static">Projeto pessoal · código privado</span></div>
+            </article>
+          </div>
+
+          <div class="projects__progress"><span id="projectsBar"></span></div>
+        </div>
+
+        <!-- Mockups: um por projeto, na mesma ordem.
+             TROQUE: coloque prints em assets/projetos/ e use style="--img:url(assets/projetos/1.jpg)" -->
+        <div class="projects__stage">
+          <div class="mock is-active" style="--img:url(assets/projetos/1.jpg)">
+            <div class="mock__bar"><i></i><i></i><i></i><span>theboss · relatórios</span></div>
+            <div class="mock__screen"></div>
+          </div>
+          <div class="mock" style="--img:url(assets/projetos/2.jpg)">
+            <div class="mock__bar"><i></i><i></i><i></i><span>nossa-financa.vercel.app</span></div>
+            <div class="mock__screen"></div>
+          </div>
+          <div class="mock" style="--img:url(assets/projetos/3.jpg)">
+            <div class="mock__bar"><i></i><i></i><i></i><span>pericia-historica</span></div>
+            <div class="mock__screen"></div>
+          </div>
+          <div class="mock" style="--img:url(assets/projetos/4.jpg)">
+            <div class="mock__bar"><i></i><i></i><i></i><span>aprenda-sistemas-fluidomecanicos</span></div>
+            <div class="mock__screen"></div>
+          </div>
+          <div class="mock" style="--img:url(assets/projetos/5.jpg)">
+            <div class="mock__bar"><i></i><i></i><i></i><span>a3-water-cooler</span></div>
+            <div class="mock__screen"></div>
+          </div>
+          <!-- Telas com nomes, datas e endereço fictícios -->
+          <div class="mock">
+            <div class="mock__bar"><i></i><i></i><i></i><span class="mock__label">casamento · início</span></div>
+            <div class="mock__screen mock__slides">
+              <img src="assets/projetos/6-home.jpg" alt="Página inicial com contagem regressiva" data-label="casamento · início">
+              <img src="assets/projetos/6-presentes.jpg" alt="Lista de presentes com filtros" data-label="casamento · presentes">
+              <img src="assets/projetos/6-mural.jpg" alt="Mural de recados dos convidados" data-label="casamento · mural de recados">
+              <img src="assets/projetos/6-admin.jpg" alt="Painel administrativo com confirmações e presentes" data-label="casamento · painel admin">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HABILIDADES ============ -->
+    <section class="skills" id="habilidades">
+      <div class="container">
+        <p class="kicker reveal">Habilidades</p>
+        <h2 class="display reveal">O QUE EU<br>SEI FAZER.</h2>
+        <p class="muted reveal section-lead">Da camada física até a aplicação no navegador.</p>
+
+        <!-- TROQUE: suas áreas e tecnologias -->
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg></div>
+            <p class="card__num">01</p>
+            <h3>Redes &amp; Telecom</h3>
+            <ul><li>TCP/IP, IPv4, IPv6 e PPPoE</li><li>VLANs, roteamento e switching</li><li>Huawei VRP e DATACOM</li><li>Fundamentos de BGP, MPLS e Eth-Trunk</li><li>Fibra óptica e troubleshooting</li></ul>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></div>
+            <p class="card__num">02</p>
+            <h3>Desenvolvimento</h3>
+            <ul><li>JavaScript e TypeScript</li><li>React, Next.js e Tailwind CSS</li><li>PostgreSQL e Prisma ORM</li><li>APIs REST</li><li>Testes automatizados</li></ul>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24"><path d="M4 17l6-6-6-6M12 19h8"/></svg></div>
+            <p class="card__num">03</p>
+            <h3>Infra &amp; DevOps</h3>
+            <ul><li>Linux (Ubuntu) e Windows</li><li>SSH, acesso remoto e virtualização</li><li>Git e GitHub</li><li>Fundamentos de CI e automação</li><li>Fundamentos de segurança</li></ul>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 010 6.3M18 14.3c1.8.8 3 2.6 3 4.7"/></svg></div>
+            <p class="card__num">04</p>
+            <h3>Gestão &amp; Atendimento</h3>
+            <ul><li>Análise e resolução de incidentes</li><li>Comunicação técnica com clientes</li><li>Gestão e organização de processos</li><li>Trabalho em equipe</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TRAJETÓRIA ============ -->
+    <section class="journey" id="trajetoria">
+      <canvas class="sparkles" id="sparkles" aria-hidden="true"></canvas>
+      <div class="container">
+        <p class="kicker reveal">Trajetória</p>
+        <h2 class="display reveal">DE ONDE EU VIM<br>ATÉ AQUI.</h2>
+
+        <ol class="timeline">
+          <li class="step reveal">
+            <p class="step__num">01 <small>/ 04</small></p>
+            <div>
+              <p class="step__date">Em andamento · conclusão em jan/2028</p>
+              <h3>Engenharia da Computação</h3>
+              <p class="muted">Universidade Potiguar (UnP), cursando o 7º período. Base em programação, sistemas, bancos de dados e automação.</p>
+            </div>
+          </li>
+          <li class="step reveal">
+            <p class="step__num">02 <small>/ 04</small></p>
+            <div>
+              <p class="step__date">2024 – atual</p>
+              <h3>Analista de Redes / Suporte Técnico</h3>
+              <p class="muted">AD Telecom. Monitoro a rede do provedor, resolvo incidentes de conectividade e configuro roteadores Huawei e DATACOM, com IPv4, IPv6, PPPoE e VLANs. Também apoio a análise de BGP, MPLS e switching.</p>
+            </div>
+          </li>
+          <li class="step reveal">
+            <p class="step__num">03 <small>/ 04</small></p>
+            <div>
+              <p class="step__date">2026 – atual</p>
+              <h3>Desenvolvedor de Projetos Independentes</h3>
+              <p class="muted">Aplicações web e sistemas de gestão, com interfaces responsivas, APIs, painéis administrativos e testes automatizados.</p>
+            </div>
+          </li>
+          <li class="step reveal">
+            <p class="step__num">04 <small>/ 04</small></p>
+            <div>
+              <p class="step__date">Atual</p>
+              <h3>Gerente e Sócio</h3>
+              <p class="muted">RD Nexus. Participo da gestão administrativa e operacional, do planejamento de iniciativas tecnológicas e das decisões estratégicas.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICAÇÕES ============ -->
+    <section class="certs" id="certificacoes">
+      <div class="container">
+        <p class="kicker reveal">Certificações</p>
+        <h2 class="display reveal">ESTUDO<br>CONTÍNUO.</h2>
+        <div class="certs__grid">
+          <div class="cert reveal"><strong>160h</strong><span>Programação de Soluções Computacionais</span><small>UnP · 2025</small></div>
+          <div class="cert reveal"><strong>40h</strong><span>Liderando 26.1: Sistemas de Controle e Inteligência Artificial</span><small>UnP · 2026</small></div>
+          <div class="cert reveal"><strong>160h</strong><span>Analista de Elementos de Máquinas e Resistência dos Materiais</span><small>UnP · 2026</small></div>
+          <div class="cert cert--total reveal"><strong>360h</strong><span>de formação complementar certificada</span><small>Total</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTATO ============ -->
+    <section class="contact" id="contato">
+      <div class="container contact__grid">
+        <div>
+          <p class="kicker reveal">Contato</p>
+          <h2 class="display display--xl reveal"><span class="metal">VAMOS</span><br><span class="metal">CONVERSAR?</span></h2>
+          <p class="muted reveal">Quer trocar ideia sobre redes, um projeto ou as soluções da RD Nexus? Me chama. Estou em Parnamirim, RN.</p>
+          <ul class="contact__list reveal">
+            <li><a href="mailto:carlosdevnetwork@gmail.com"><span>E-mail</span>carlosdevnetwork@gmail.com <i>↗</i></a></li>
+            <li><a href="https://www.linkedin.com/in/carlos-henrique-8a4770263" target="_blank" rel="noopener"><span>LinkedIn</span>/in/carlos-henrique <i>↗</i></a></li>
+            <li><a href="https://github.com/Carlosdevnet131036" target="_blank" rel="noopener"><span>GitHub</span>@Carlosdevnet131036 <i>↗</i></a></li>
+            <li><a href="https://wa.me/5584998512890" target="_blank" rel="noopener"><span>WhatsApp</span>(84) 99851-2890 <i>↗</i></a></li>
+          </ul>
+        </div>
+        <div class="contact__photo reveal">
+          <img src="assets/foto.jpg" alt="" onerror="this.parentElement.classList.add('is-empty')">
+          <div class="photo-placeholder">
+            <svg viewBox="0 0 200 240" aria-hidden="true"><circle cx="100" cy="80" r="44"/><path d="M20 240c0-55 36-90 80-90s80 35 80 90z"/></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#inicio" class="nav__logo">CH</a>
+    <p>Carlos Henrique · Redes &amp; Desenvolvimento · <span id="year"></span></p>
+    <a href="#inicio" class="link">Voltar ao topo ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

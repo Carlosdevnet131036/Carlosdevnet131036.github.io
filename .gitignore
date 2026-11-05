@@ -1,0 +1,7 @@
+# Fica só no computador, não vai para o site
+*.mp4
+curriculo-fonte/
+.claude/
+assets/curriculo
+assets/curriculo.pdf
+assets/foto.png
